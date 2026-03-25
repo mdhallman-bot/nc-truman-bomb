@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Atomic Bomb Decision - Sheltered Version / Decisión sobre la bomba atómica - versión con apoyo</title>
+<style>
+  :root{
+    --bg:#0f172a; --panel:#111827; --panel2:#1f2937; --text:#f9fafb; --muted:#cbd5e1;
+    --accent:#fcd34d; --green:#166534; --greenb:#86efac; --red:#7f1d1d; --redb:#fca5a5;
+    --yellow:#713f12; --yellowb:#fde68a; --border:#334155;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  .wrap{max-width:1180px;margin:0 auto;padding:20px}
+  .panel,.card{background:rgba(15,23,42,.96);border:1px solid var(--border);border-radius:20px;padding:20px;margin-bottom:20px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  h1,h2,h3{margin:0 0 12px 0} h1{font-size:2rem} h2{font-size:1.45rem;color:var(--accent)} h3{font-size:1.08rem}
+  .muted{color:var(--muted)} .small{font-size:.92rem}
+  .section{display:none}.section.active{display:block}
+  .btn{border:1px solid var(--border);background:#0b1220;color:var(--text);padding:12px 18px;border-radius:14px;cursor:pointer;font-weight:bold}
+  .btn:hover{border-color:#64748b}.btn-primary{background:var(--accent);color:#111827;border-color:var(--accent)} .btn:disabled{opacity:.45;cursor:not-allowed}
+  .top-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px}
+  .grid-2{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}
+  .grid-equal{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .icon{font-size:1.7rem;margin-right:8px}.tag{display:inline-block;padding:6px 12px;border-radius:999px;background:#1e293b;font-size:.8rem;font-weight:bold;margin-right:8px;margin-bottom:8px}
+  .takeaway{margin-top:16px;padding:16px;border-radius:18px;background:#020617;border:1px solid var(--border)}
+  .takeaway-title{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:bold}
+  .takeaway-text{margin-top:8px;color:#fde68a;font-weight:bold;font-size:1.02rem}
+  .data-box{margin-top:12px;padding:12px 14px;border-radius:14px;background:#0b1220;border:1px solid var(--border)}
+  .choices{display:grid;gap:10px;margin-top:10px}
+  .choice,.option-card,.tile{border:1px solid var(--border);border-radius:16px;padding:14px 16px;cursor:pointer;background:#020617;transition:.15s ease}
+  .choice.green.selected,.option-card.green.selected{background:rgba(22,101,52,.38);border-color:var(--greenb)}
+  .choice.red.selected,.option-card.red.selected{background:rgba(127,29,29,.38);border-color:var(--redb)}
+  .choice.yellow.selected,.option-card.yellow.selected{background:rgba(113,63,18,.38);border-color:var(--yellowb)}
+  textarea{width:100%;background:#020617;color:var(--text);border:1px solid var(--border);border-radius:16px;padding:14px;font:inherit;min-height:150px;resize:vertical}
+  textarea.invalid{border-color:#f87171!important}
+  input[type=range]{width:100%}
+  .stem-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .stem{background:#0b1220;border:1px solid var(--border);border-radius:14px;padding:12px}
+  .stem strong{color:var(--accent)}
+  .warning{color:#fecaca;font-weight:bold;margin-top:10px;display:none}
+  .summary-box{background:#fff;color:#000;border-radius:20px;padding:20px;border:1px solid #d1d5db}
+  .teacher-table{display:grid;grid-template-columns:70px 120px 70px 1fr;gap:10px}
+  .teacher-head{font-weight:bold;border-bottom:2px solid #cbd5e1;padding-bottom:6px}
+  .teacher-row{padding:8px 0;border-bottom:1px solid #e5e7eb}
+  .tile.selected{border-color:var(--accent);background:rgba(252,211,77,.12)}
+  .progress{width:100%;height:14px;border-radius:999px;overflow:hidden;background:#1e293b;margin:16px 0 24px 0}
+  .progress-fill{height:100%;background:var(--accent)}
+  .support-note{padding:12px 14px;border-radius:14px;background:#0b1220;border:1px solid var(--border);margin-top:12px}
+  .rubric-row{display:grid;grid-template-columns:220px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #334155}
+  .score-box{display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:start}
+  .big-score{background:#0f172a;color:#fff;border-radius:16px;padding:16px;text-align:center}
+  .big-score .num{font-size:2.3rem;font-weight:bold;line-height:1}
+  .band{font-weight:bold}
+  .good{color:#166534}.mid{color:#92400e}.low{color:#991b1b}
+  .briefing-nav-btn{width:100%;text-align:left;margin-bottom:10px}
+  .panel-box{border:1px solid #d1d5db;border-radius:12px;padding:12px;margin-top:12px}
+  @media (max-width:900px){.grid-2,.grid-equal,.stem-grid,.teacher-table,.rubric-row,.score-box{grid-template-columns:1fr}}
+  @media print{body{background:#fff;color:#000}.no-print{display:none!important}.summary-box{box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="panel no-print">
+    <div class="muted" style="text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;font-weight:bold;">Sheltered / newcomer version / versión con apoyo para recién llegados</div>
+    <h1>Atomic Bomb Decision / Decisión sobre la bomba atómica</h1>
+    <div class="muted">Read 8 briefing cards, decide what each means, pick your Top 3 evidence cards, and make a final decision. / Lee 8 tarjetas informativas, decide qué significa cada una, escoge tus 3 evidencias más importantes y toma una decisión final.</div>
+  </div>
+
+  <section id="intro" class="section active panel">
+    <h2>Mission / Misión</h2>
+    <p><strong>You are helping President Truman. / Estás ayudando al presidente Truman.</strong> It is July 1945. Germany surrendered, but Japan is still fighting. The United States must decide how to end the war. / Es julio de 1945. Alemania se rindió, pero Japón sigue peleando. Estados Unidos debe decidir cómo terminar la guerra.</p>
+    <div class="support-note">
+      <strong>Your job / Tu trabajo:</strong>
+      <div class="small">1. Read each card. 2. Choose toward / away / complicated. 3. Rate importance. 4. Write a short reason. 5. Pick Top 3 cards. 6. Write your decision. / 1. Lee cada tarjeta. 2. Escoge a favor / en contra / complicado. 3. Califica la importancia. 4. Escribe una razón corta. 5. Escoge tus 3 tarjetas principales. 6. Escribe tu decisión.</div>
+    </div>
+    <div class="top-nav"><button class="btn btn-primary" onclick="showSection('rubric')">Next / Siguiente</button></div>
+  </section>
+
+  <section id="rubric" class="section panel">
+    <h2>Rubric / How You Can Do Well (100 points) / Rúbrica / Cómo te puede ir bien (100 puntos)</h2>
+    <div class="support-note"><strong>Important / Importante:</strong> Your score will go up if you use <strong>specific numbers or data / números o datos específicos</strong> from the cards, like “10,221 soldiers” or “1–2 bombs.” / Tu puntaje subirá si usas números o datos específicos de las tarjetas, como “10,221 soldados” o “1–2 bombas”.</div>
+    <div class="rubric-row"><div><strong>Complete the cards (30) / Completa las tarjetas (30)</strong></div><div>Finish all 8 cards with a direction, importance rating, and short reason. / Termina las 8 tarjetas con una dirección, una calificación de importancia y una razón corta.</div></div>
+    <div class="rubric-row"><div><strong>Top 3 evidence (15) / 3 evidencias principales (15)</strong></div><div>Choose 3 strong evidence cards. / Escoge 3 tarjetas de evidencia fuertes.</div></div>
+    <div class="rubric-row"><div><strong>Final writing (25) / Escritura final (25)</strong></div><div>Explain your decision clearly using card numbers and evidence. / Explica tu decisión claramente usando números de tarjeta y evidencia.</div></div>
+    <div class="rubric-row"><div><strong>Reflection (15) / Reflexión (15)</strong></div><div>Explain if the new information changed your thinking. / Explica si la nueva información cambió tu forma de pensar.</div></div>
+    <div class="rubric-row"><div><strong>Evidence use (15) / Uso de evidencia (15)</strong></div><div>Use card numbers and important details or numbers from the cards. / Usa números de tarjeta y detalles o números importantes de las tarjetas.</div></div>
+    <div class="top-nav">
+      <button class="btn" onclick="showSection('intro')">Back / Regresar</button>
+      <button class="btn btn-primary" onclick="startCards()">Next / Siguiente</button>
+    </div>
+  </section>
+
+  <section id="cards" class="section">
+    <div class="grid-2">
+      <div class="panel no-print">
+        <div class="muted" style="text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;font-weight:bold;">Briefing progress / Progreso de tarjetas</div>
+        <h3 id="cardCounter" style="margin-top:12px;">Card 1 of 8</h3>
+        <div class="progress"><div id="progressFill" class="progress-fill" style="width:12.5%"></div></div>
+        <div id="briefingNav"></div>
+        <div class="small" style="margin-top:10px;">Completed / Completadas: <span id="doneCount">0</span> / 8</div>
+      </div>
+      <div>
+        <div id="singleCard"></div>
+        <div class="panel no-print">
+          <div class="top-nav">
+            <button class="btn" id="prevBtn" onclick="prevCard()">Previous / Anterior</button>
+            <button class="btn btn-primary" id="nextCardBtn" onclick="nextCard()">Next Card</button>
+          </div>
+          <div id="cardWarning" class="warning">Please choose a direction, move the slider, and write at least one short reason. / Por favor, escoge una dirección, mueve el control y escribe al menos una razón corta.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="top3" class="section panel">
+    <h2>Top 3 Evidence / 3 evidencias principales</h2>
+    <p>Click the <strong>3 most important cards</strong>. These cards will appear on your writing page. / Haz clic en las <strong>3 tarjetas más importantes</strong>. Estas tarjetas aparecerán en tu página de escritura.</p>
+    <div id="top3Grid" class="grid"></div>
+    <div class="top-nav">
+      <button class="btn" onclick="showSection('cards')">Back / Regresar</button>
+      <button class="btn btn-primary" onclick="goDecision()">Next / Siguiente</button>
+    </div>
+    <div id="top3Warning" class="warning">Please choose exactly 3 cards. / Escoge exactamente 3 tarjetas.</div>
+  </section>
+
+  <section id="decision" class="section">
+    <div class="grid-equal">
+      <div class="panel">
+        <h2>Final Decision / Decisión final</h2>
+        <div id="finalOptions" class="choices"></div>
+
+        <div class="support-note">
+          <strong>Choose a writing scaffold / Escoge un apoyo para escribir:</strong>
+          <div class="stem-grid" style="margin-top:10px;">
+            <div class="stem"><strong>Level 1 / Nivel 1</strong><br>Card __ shows ____. Truman should ____. / La tarjeta __ muestra ____. Truman debe ____.</div>
+            <div class="stem"><strong>Level 2 / Nivel 2</strong><br>I think Truman should ____ because Card __ shows ____. / Yo pienso que Truman debe ____ porque la tarjeta __ muestra ____.</div>
+            <div class="stem"><strong>Level 3 / Nivel 3</strong><br>Card __ is important because ____. Another important card is Card __ because ____. / La tarjeta __ es importante porque ____. Otra tarjeta importante es la tarjeta __ porque ____.</div>
+            <div class="stem"><strong>Level 4 / Nivel 4</strong><br>The evidence in Cards __ and __ shows ____, so the stronger decision is ____ because ____. / La evidencia en las tarjetas __ y __ muestra ____, así que la decisión más fuerte es ____ porque ____.</div>
+          </div>
+        </div>
+
+        <label style="display:block;margin-top:14px;"><strong>Write your reason / Escribe tu razón:</strong></label>
+        <textarea id="finalReason" placeholder="I think Truman should ____ because Card __ shows ____. / Yo pienso que Truman debe ____ porque la tarjeta __ muestra ____. Another important card is Card __ because _____."></textarea>
+      </div>
+      <div class="panel">
+        <h2>My Top 3 Cards / Mis 3 tarjetas principales</h2>
+        <div class="small muted">Use these card numbers in your writing. / Usa estos números de tarjeta en tu escritura.</div>
+        <div id="top3Reference"></div>
+      </div>
+    </div>
+    <div class="panel no-print">
+      <div class="top-nav">
+        <button class="btn" onclick="showSection('top3')">Back / Regresar</button>
+        <button class="btn btn-primary" onclick="goDebrief()">Next / Siguiente</button>
+      </div>
+      <div id="decisionWarning" class="warning">Please choose a final decision and write a reason. / Escoge una decisión final y escribe una razón.</div>
+    </div>
+  </section>
+
+  <section id="debrief" class="section panel">
+    <h2>Debrief - New Information / Cierre - Nueva información</h2>
+    <p>Click the boxes to read new information historians discuss today. / Haz clic en las cajas para leer nueva información que los historiadores discuten hoy.</p>
+    <div id="debriefBoxes" class="grid"></div>
+
+    <div class="support-note">
+      <strong>Reflection sentence help / Ayuda para la reflexión:</strong>
+      <div class="stem-grid" style="margin-top:10px;">
+        <div class="stem"><strong>Level 1 / Nivel 1</strong><br>At first I thought ____. Now I think ____. / Al principio pensé ____. Ahora pienso ____.</div>
+        <div class="stem"><strong>Level 2 / Nivel 2</strong><br>The new information changed / did not change my thinking because ____. / La nueva información cambió / no cambió mi forma de pensar porque ____.</div>
+        <div class="stem"><strong>Level 3 / Nivel 3</strong><br>At first I thought ____, but now I think ____ because the new information shows ____. / Al principio pensé ____, pero ahora pienso ____ porque la nueva información muestra ____.</div>
+        <div class="stem"><strong>Level 4 / Nivel 4</strong><br>This new information makes the decision more complicated because ____. / Esta nueva información hace la decisión más complicada porque ____.</div>
+      </div>
+    </div>
+
+    <label style="display:block;margin-top:14px;"><strong>Did the new information change your thinking? / ¿La nueva información cambió tu forma de pensar?</strong></label>
+    <textarea id="reflection" placeholder="At first I thought ____. Now I think ____ because _____. / Al principio pensé ____. Ahora pienso ____ porque _____."></textarea>
+    <div class="top-nav no-print">
+      <button class="btn" onclick="showSection('decision')">Back / Regresar</button>
+      <button class="btn btn-primary" onclick="goReport()">Next / Siguiente</button>
+    </div>
+    <div id="reflectionWarning" class="warning">Please write a short reflection. / Escribe una reflexión corta.</div>
+  </section>
+
+  <section id="report" class="section summary-box">
+    <div class="no-print" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+      <button class="btn" onclick="showSection('debrief')">Back / Regresar</button>
+      <button class="btn btn-primary" onclick="window.print()">Save as PDF / Guardar como PDF</button>
+    </div>
+    <h2 style="color:black;">My Decision Report / Mi reporte de decisión</h2>
+
+    <div class="panel-box">
+      <h3>How to Save as PDF / Guardar como PDF / Cómo guardar como PDF</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;">
+        <div style="border:1px solid #d1d5db;border-radius:12px;padding:10px;text-align:center;">🖨️<br><strong>1. Click Save as PDF / Guardar como PDF / 1. Haz clic en Guardar como PDF</strong></div>
+        <div style="border:1px solid #d1d5db;border-radius:12px;padding:10px;text-align:center;">📄<br><strong>2. Destination = Save as PDF / Guardar como PDF / 2. Destino = Guardar como PDF</strong></div>
+        <div style="border:1px solid #d1d5db;border-radius:12px;padding:10px;text-align:center;">💾<br><strong>3. Save file / 3. Guarda el archivo</strong></div>
+        <div style="border:1px solid #d1d5db;border-radius:12px;padding:10px;text-align:center;">📤<br><strong>4. Upload to Google Classroom / 4. Súbelo a Google Classroom</strong></div>
+      </div>
+    </div>
+
+    <div class="panel-box">
+      <h3>Self-Check Score + Rubric (100 points) / Autoevaluación + rúbrica (100 puntos)</h3>
+      <div id="scoreSummary"></div>
+      <div id="scoreBands" style="margin-top:12px;"></div>
+      <div id="writingFeedback" style="margin-top:12px;"></div>
+    </div>
+
+    <div class="panel-box"><h3>Final Decision / Decisión final</h3><div id="reportDecision"></div></div>
+    <div class="panel-box"><h3>My Top 3 Evidence / 3 evidencias principales Cards</h3><div id="reportTop3"></div></div>
+    <div class="panel-box"><h3>My Writing / Mi escritura</h3><div id="reportReason" style="white-space:pre-wrap;"></div></div>
+    <div class="panel-box"><h3>My Reflection / Mi reflexión</h3><div id="reportReflection" style="white-space:pre-wrap;"></div></div>
+
+    <div class="panel-box">
+      <h3>Teacher View / Vista del maestro</h3>
+      <div class="teacher-table teacher-head"><div>Card / Tarjeta</div><div>Direction / Dirección</div><div>Rate / Calificación</div><div>Student reason / Razón del estudiante</div></div>
+      <div id="teacherView"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+const cards = [
+  {id:1,icon:"⚔️",title:"Okinawa Battle / Batalla de Okinawa",category:"Military Cost / Costo militar",date:"Spring 1945 / Primavera de 1945",source:"Military summary / Resumen militar",text:"At Okinawa, over 10,000 U.S. soldiers died. Many more were wounded. The fighting was very intense. / En Okinawa, murieron más de 10,000 soldados de EE.UU. Muchos más resultaron heridos. La pelea fue muy intensa.",data:"Data: 10,221 U.S. soldiers killed or missing; 27,704 wounded. / Datos: 10,221 soldados de EE.UU. muertos o desaparecidos; 27,704 heridos.",takeaway:"This battle made leaders worry that an invasion of Japan would be very deadly. / Esta batalla hizo que los líderes temieran que una invasión de Japón sería muy mortal."},
+  {id:2,icon:"🚢",title:"Invasion Plan / Plan de invasión",category:"Military Plan / Plan militar",date:"Summer 1945 / Verano de 1945",source:"War planning / Planificación de guerra",text:"The United States was planning to invade Japan. Leaders thought many people could die. / Estados Unidos estaba planeando invadir Japón. Los líderes pensaban que muchas personas podían morir.",data:"Data: Some estimates predicted hundreds of thousands of U.S. casualties. / Datos: Algunas estimaciones predijeron cientos de miles de bajas estadounidenses.",takeaway:"An invasion looked dangerous and costly. / Una invasión parecía peligrosa y costosa."},
+  {id:3,icon:"💥",title:"Japan Is Weak but Fighting / Japón está débil pero sigue peleando",category:"Enemy Condition / Condición del enemigo",date:"July 1945 / Julio de 1945",source:"Condition report / Informe de condición",text:"Japan had lost much of its navy and air force, but it still did not surrender. / Japón había perdido gran parte de su marina y su fuerza aérea, pero todavía no se rendía.",data:"Data: Japan was weakened, but it still had many soldiers. / Datos: Japón estaba debilitado, pero todavía tenía muchos soldados.",takeaway:"Japan was not winning, but it was still resisting. / Japón no estaba ganando, pero seguía resistiendo."},
+  {id:4,icon:"☢️",title:"The Atomic Bomb Works / La bomba atómica funciona",category:"Atomic Bomb / Bomba atómica",date:"July 1945 / Julio de 1945",source:"Weapons report / Informe de armas",text:"The Trinity test showed the bomb worked. Truman now had a very powerful new weapon. / La prueba Trinity mostró que la bomba funcionaba. Truman ahora tenía una arma nueva y muy poderosa.",data:"Data: The first successful atomic bomb test was in July 1945. / Datos: La primera prueba exitosa de la bomba atómica fue en julio de 1945.",takeaway:"The U.S. had a new way to try to end the war quickly. / EE.UU. tenía una nueva manera de tratar de terminar la guerra rápidamente."},
+  {id:5,icon:"⚠️",title:"Japan Was Warned / Japón fue advertido",category:"Diplomacy / Diplomacia",date:"July 1945 / Julio de 1945",source:"Potsdam warning / Advertencia de Potsdam",text:"The United States warned Japan to surrender or face destruction. Japan did not accept right away. / Estados Unidos advirtió a Japón que se rindiera o enfrentaría destrucción. Japón no aceptó de inmediato.",data:"Data: The Potsdam Declaration warned of 'prompt and utter destruction.' / Datos: La Declaración de Potsdam advirtió sobre una 'destrucción rápida y total.'",takeaway:"Japan had already been warned before the bombs were used. / Japón ya había sido advertido antes de que se usaran las bombas."},
+  {id:6,icon:"🇷🇺",title:"The Soviet Union / La Unión Soviética",category:"Foreign Policy / Política exterior",date:"August 1945 / Agosto de 1945",source:"Foreign policy briefing / Informe de política exterior",text:"The Soviet Union was expected to join the war against Japan soon. / Se esperaba que la Unión Soviética entrara pronto en la guerra contra Japón.",data:"Data: Soviet entry was expected in August 1945. / Datos: Se esperaba la entrada soviética en agosto de 1945.",takeaway:"Waiting might bring more pressure on Japan. / Esperar podría traer más presión sobre Japón."},
+  {id:7,icon:"👨‍👩‍👧",title:"Civilians / Civiles",category:"Human Cost / Costo humano",date:"1945",source:"Moral concern / Preocupación moral",text:"If the bomb was used on a city, many civilians would die. / Si se usaba la bomba en una ciudad, muchos civiles morirían.",data:"Data: Atomic bombs could kill tens of thousands of civilians. / Datos: Las bombas atómicas podían matar a decenas de miles de civiles.",takeaway:"The bomb might end the war faster, but it would cause great harm. / La bomba podría terminar la guerra más rápido, pero causaría un gran daño."},
+  {id:8,icon:"📦",title:"Few Bombs / Pocas bombas",category:"Military Reality / Realidad militar",date:"1945",source:"Supply report / Informe de suministro",text:"The U.S. did not have many atomic bombs ready in summer 1945. / EE.UU. no tenía muchas bombas atómicas listas en el verano de 1945.",data:"Data: Only 1–2 bombs were ready at first. / Datos: Solo 1–2 bombas estaban listas al principio.",takeaway:"A demonstration was risky because the U.S. had very few bombs. / Una demostración era arriesgada porque EE.UU. tenía muy pocas bombas."}
+];
+const debrief = [
+  {icon:"☢️",title:"Radiation / Radiación",text:"The bomb hurt people for a long time, not just on the first day. / La bomba dañó a las personas por mucho tiempo, no solo el primer día."},
+  {icon:"🇯🇵",title:"Japan / Japón",text:"Some Japanese leaders may have wanted peace sooner than the U.S. understood. / Algunos líderes japoneses quizá querían la paz antes de lo que EE.UU. entendió."},
+  {icon:"🇷🇺",title:"Soviet Union / Unión Soviética",text:"The Soviet Union entered the war in August 1945. This may have pushed Japan toward surrender. / La Unión Soviética entró en la guerra en agosto de 1945. Esto pudo empujar a Japón hacia la rendición."},
+  {icon:"👑",title:"The Emperor / El emperador",text:"Japan was later allowed to keep the emperor. Some historians ask if this could have happened earlier. / Más tarde a Japón se le permitió conservar al emperador. Algunos historiadores preguntan si esto pudo haber pasado antes."},
+  {icon:"🌍",title:"Nuclear Age / Era nuclear",text:"The bombing helped begin the nuclear age and later arms races. / El bombardeo ayudó a comenzar la era nuclear y después las carreras armamentistas."}
+];
+const finalOptions = [
+  {value:"Use the bomb / Usar la bomba", cls:"green", desc:"Use the bomb quickly to try to end the war. / Usa la bomba rápidamente para tratar de terminar la guerra."},
+  {value:"Demonstrate the bomb first / Demostrar la bomba primero", cls:"yellow", desc:"Show the bomb first before attacking a city. / Muestra la bomba primero antes de atacar una ciudad."},
+  {value:"Do not use the bomb now / No usar la bomba ahora", cls:"red", desc:"Wait, use other pressure, or change surrender terms. / Espera, usa otra presión o cambia las condiciones de rendición."}
+];
+const state = {responses:{}, currentCard:0, top3:[], finalChoice:"", finalReason:"", reflection:""};
+cards.forEach(c=>state.responses[c.id]={direction:"", importance:3, reason:""});
+
+function showSection(id){
+  document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+  if(id==="cards") renderSingleCard();
+  if(id==="top3") renderTop3();
+  if(id==="decision") renderDecision();
+  if(id==="debrief") renderDebrief();
+  if(id==="report") renderReport();
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function startCards(){ state.currentCard=0; showSection("cards"); }
+function cardComplete(id){
+  const r=state.responses[id];
+  return r.direction && String(r.importance).length>0 && r.reason.trim().length>=10;
+}
+function countDone(){ return cards.filter(c=>cardComplete(c.id)).length; }
+function prettyDirection(v){ if(v==="toward") return "Toward"; if(v==="away") return "Away"; return "Complicated"; }
+
+function renderBriefingNav(){
+  const nav = document.getElementById("briefingNav");
+  nav.innerHTML = "";
+  cards.forEach((card, index)=>{
+    const complete = cardComplete(card.id);
+    const btn = document.createElement("button");
+    btn.className = "btn briefing-nav-btn";
+    if(index===state.currentCard) btn.style.borderColor = "#fcd34d";
+    btn.innerHTML = `<strong>${card.id}. ${card.title}</strong><br><span class="small ${complete ? '' : 'muted'}">${complete ? 'Complete' : 'Incomplete'}</span>`;
+    btn.onclick = ()=>{ state.currentCard=index; renderSingleCard(); };
+    nav.appendChild(btn);
+  });
+}
+function renderSingleCard(){
+  renderBriefingNav();
+  document.getElementById("doneCount").textContent = countDone();
+  document.getElementById("cardCounter").textContent = `Card ${state.currentCard+1} of ${cards.length}`;
+  document.getElementById("progressFill").style.width = (((state.currentCard+1)/cards.length)*100)+"%";
+  document.getElementById("prevBtn").disabled = state.currentCard===0;
+  document.getElementById("nextCardBtn").textContent = state.currentCard===cards.length-1 ? "Next: Top 3 Evidence / 3 evidencias principales" : "Next Card";
+
+  const card = cards[state.currentCard];
+  const r = state.responses[card.id];
+  const wrap = document.getElementById("singleCard");
+  wrap.innerHTML = `
+    <div class="panel">
+      <div><span class="tag">${card.category}</span><span class="tag">${card.date}</span><span class="tag">${card.source}</span></div>
+      <h2 style="margin-top:12px;color:white;">${card.icon} ${card.title}</h2>
+      <p style="font-size:1.08rem;line-height:1.7;">${card.text}</p>
+      <div class="data-box"><strong>${card.data}</strong></div>
+      <div class="takeaway">
+        <div class="takeaway-title">Main Takeaway</div>
+        <div class="takeaway-text">${card.takeaway}</div>
+      </div>
+
+      <div class="grid-equal" style="margin-top:20px;">
+        <div>
+          <div><strong>How does this card affect your decision? / ¿Cómo afecta esta tarjeta tu decisión?</strong></div>
+          <div id="choiceWrap" class="choices"></div>
+        </div>
+        <div>
+          <div><strong>Importance rating: / Nivel de importancia: <span id="importanceValue">${r.importance}</span> / 5</strong></div>
+          <input type="range" id="importanceRange" min="1" max="5" value="${r.importance}">
+          <div class="small muted" style="display:flex;justify-content:space-between;"><span>1 = small / poca importancia</span><span>5 = very important / muy importante</span></div>
+        </div>
+      </div>
+
+      <div class="support-note">
+        <strong>Sentence help:</strong><br>
+        Card ${card.id} shows ____. / La tarjeta ${card.id} muestra ____.<br>
+        This is important because ____. / Esto es importante porque ____.<br>
+        This matters because ____, so Truman should / should not ____. / Esto importa porque ____, así que Truman debe / no debe ____.
+      </div>
+
+      <div style="margin-top:14px;"><strong>Why does this matter?</strong></div>
+      <textarea id="cardReason" placeholder="Card ${card.id} matters because _____. / La tarjeta ${card.id} importa porque _____.">${r.reason}</textarea>
+    </div>
+  `;
+  const choiceWrap = document.getElementById("choiceWrap");
+  [
+    {value:"toward", label:"Pushes me toward using the bomb / Me empuja a usar la bomba", cls:"green"},
+    {value:"away", label:"Pushes me away from using the bomb / Me aleja de usar la bomba", cls:"red"},
+    {value:"complicated", label:"Makes the decision more complicated / Hace la decisión más complicada", cls:"yellow"}
+  ].forEach(opt=>{
+    const div=document.createElement("div");
+    div.className="choice "+opt.cls+(r.direction===opt.value?" selected":"");
+    div.textContent=opt.label;
+    div.onclick=()=>{ state.responses[card.id].direction=opt.value; renderSingleCard(); };
+    choiceWrap.appendChild(div);
+  });
+  document.getElementById("importanceRange").oninput = e => {
+    state.responses[card.id].importance = Number(e.target.value);
+    document.getElementById("importanceValue").textContent = e.target.value;
+  };
+  document.getElementById("cardReason").oninput = e => {
+    state.responses[card.id].reason = e.target.value;
+    if(e.target.value.trim().length>=10) e.target.classList.remove("invalid");
+  };
+}
+function nextCard(){
+  const card = cards[state.currentCard];
+  const warn = document.getElementById("cardWarning");
+  if(!cardComplete(card.id)){
+    warn.style.display = "block";
+    const area = document.getElementById("cardReason");
+    if(area && area.value.trim().length<10) area.classList.add("invalid");
+    return;
+  }
+  warn.style.display = "none";
+  if(state.currentCard < cards.length-1){ state.currentCard += 1; renderSingleCard(); }
+  else showSection("top3");
+}
+function prevCard(){ if(state.currentCard>0){ state.currentCard -= 1; renderSingleCard(); } }
+
+function renderTop3(){
+  const grid = document.getElementById("top3Grid");
+  grid.innerHTML = "";
+  cards.forEach(card=>{
+    const r = state.responses[card.id];
+    const div = document.createElement("div");
+    div.className = "tile" + (state.top3.includes(card.id) ? " selected" : "");
+    div.innerHTML = `<strong>Card ${card.id}: ${card.icon} ${card.title}</strong><div class="small" style="margin-top:6px;">${card.takeaway}</div><div class="small" style="margin-top:6px;"><strong>Importance:</strong> ${r.importance}/5</div>`;
+    div.onclick = ()=>{
+      if(state.top3.includes(card.id)) state.top3 = state.top3.filter(x=>x!==card.id);
+      else if(state.top3.length<3) state.top3.push(card.id);
+      else { state.top3.shift(); state.top3.push(card.id); }
+      renderTop3();
+    };
+    grid.appendChild(div);
+  });
+}
+function goDecision(){
+  const warn = document.getElementById("top3Warning");
+  if(state.top3.length!==3){ warn.style.display="block"; return; }
+  warn.style.display="none";
+  showSection("decision");
+}
+function renderDecision(){
+  const optionsWrap = document.getElementById("finalOptions");
+  optionsWrap.innerHTML = "";
+  finalOptions.forEach(opt=>{
+    const div = document.createElement("div");
+    div.className = "option-card "+opt.cls+(state.finalChoice===opt.value?" selected":"");
+    div.innerHTML = `<strong>${opt.value}</strong><div class="small">${opt.desc}</div>`;
+    div.onclick = ()=>{ state.finalChoice = opt.value; renderDecision(); };
+    optionsWrap.appendChild(div);
+  });
+  const ref = document.getElementById("top3Reference");
+  ref.innerHTML = "";
+  state.top3.map(id=>cards.find(c=>c.id===id)).forEach(card=>{
+    const r = state.responses[card.id];
+    const div = document.createElement("div");
+    div.className = "big-line";
+    div.innerHTML = `<strong>Card ${card.id}: ${card.icon} ${card.title}</strong><br><span class="small"><strong>${card.data}</strong></span><br><span class="small">${card.takeaway}</span><br><span class="small"><strong>Your choice:</strong> ${prettyDirection(r.direction)} | <strong>Importance:</strong> ${r.importance}/5</span>`;
+    ref.appendChild(div);
+  });
+  const area = document.getElementById("finalReason");
+  area.value = state.finalReason;
+  area.oninput = e => state.finalReason = e.target.value;
+}
+function goDebrief(){
+  const warn = document.getElementById("decisionWarning");
+  if(!state.finalChoice || state.finalReason.trim().length < 20){ warn.style.display="block"; return; }
+  warn.style.display="none";
+  showSection("debrief");
+}
+function renderDebrief(){
+  const wrap = document.getElementById("debriefBoxes");
+  wrap.innerHTML = "";
+  debrief.forEach(d=>{
+    const div = document.createElement("div");
+    div.className = "tile";
+    div.innerHTML = `<strong>${d.icon} ${d.title}</strong><div class="small" style="margin-top:8px;">${d.text}</div>`;
+    wrap.appendChild(div);
+  });
+  document.getElementById("reflection").value = state.reflection;
+  document.getElementById("reflection").oninput = e => state.reflection = e.target.value;
+}
+function goReport(){
+  const warn = document.getElementById("reflectionWarning");
+  if(state.reflection.trim().length < 12){ warn.style.display="block"; return; }
+  warn.style.display="none";
+  showSection("report");
+}
+function buildFeedback(){
+  const complete = countDone();
+  let completion=0, top3=0, writing=0, reflection=0, evidence=0;
+  completion = complete===8 ? 30 : complete>=6 ? 22 : complete>=4 ? 15 : 8;
+  top3 = state.top3.length===3 ? 15 : state.top3.length===2 ? 8 : 3;
+  const reasonLen = state.finalReason.trim().length;
+  writing = reasonLen>=140 ? 25 : reasonLen>=80 ? 18 : reasonLen>=20 ? 10 : 4;
+  const reflLen = state.reflection.trim().length;
+  reflection = reflLen>=90 ? 15 : reflLen>=40 ? 10 : reflLen>=12 ? 5 : 2;
+  const citedNums = (state.finalReason.match(/Card\s*\d/gi)||[]).length;
+  evidence = citedNums>=2 ? 15 : citedNums>=1 ? 8 : 3;
+  const total = completion + top3 + writing + reflection + evidence;
+
+  const strengths=[], grows=[];
+  if(completion>=22) strengths.push("You completed most or all of the cards."); else grows.push("Finish every card with a direction, rating, and short reason.");
+  if(top3===15) strengths.push("You chose 3 top evidence cards."); else grows.push("Choose exactly 3 top evidence cards.");
+  if(writing>=18) strengths.push("Your final writing has good detail."); else grows.push("Add more detail to your final writing.");
+  if(evidence>=8) strengths.push("You used card numbers in your writing."); else grows.push("Use card numbers like Card 1 or Card 4 in your writing.");
+  if(reflection>=10) strengths.push("Your reflection explains your thinking."); else grows.push("Write more in your reflection about how your thinking changed.");
+
+  return {total, completion, top3, writing, reflection, evidence, strengths, grows};
+}
+function band(score,max){
+  const p = score/max;
+  if(p>=.9) return ["Strong", "good"];
+  if(p>=.7) return ["Okay", "mid"];
+  return ["Needs work", "low"];
+}
+function renderReport(){
+  document.getElementById("reportDecision").textContent = state.finalChoice;
+  document.getElementById("reportReason").textContent = state.finalReason;
+  document.getElementById("reportReflection").textContent = state.reflection;
+
+  const top = document.getElementById("reportTop3");
+  top.innerHTML = "";
+  state.top3.map(id=>cards.find(c=>c.id===id)).forEach(card=>{
+    const div = document.createElement("div");
+    div.style.marginTop = "8px";
+    div.innerHTML = `<strong>Card ${card.id}: ${card.title}</strong> — ${card.data}`;
+    top.appendChild(div);
+  });
+
+  const fb = buildFeedback();
+  document.getElementById("scoreSummary").innerHTML = `<div class="score-box"><div class="big-score"><div class="num">${fb.total}</div><div>/ 100</div></div><div><div><strong>This is a self-check score.</strong> It shows how well you completed the task and used evidence.</div></div></div>`;
+  const bandsHTML = `
+    <div class="rubric-row"><div><strong>Complete the cards (30) / Completa las tarjetas (30)</strong></div><div><span class="band ${band(fb.completion,30)[1]}">${fb.completion}/30 - ${band(fb.completion,30)[0]}</span></div></div>
+    <div class="rubric-row"><div><strong>Top 3 evidence (15) / 3 evidencias principales (15)</strong></div><div><span class="band ${band(fb.top3,15)[1]}">${fb.top3}/15 - ${band(fb.top3,15)[0]}</span></div></div>
+    <div class="rubric-row"><div><strong>Final writing (25) / Escritura final (25)</strong></div><div><span class="band ${band(fb.writing,25)[1]}">${fb.writing}/25 - ${band(fb.writing,25)[0]}</span></div></div>
+    <div class="rubric-row"><div><strong>Reflection (15) / Reflexión (15)</strong></div><div><span class="band ${band(fb.reflection,15)[1]}">${fb.reflection}/15 - ${band(fb.reflection,15)[0]}</span></div></div>
+    <div class="rubric-row"><div><strong>Evidence use (15) / Uso de evidencia (15)</strong></div><div><span class="band ${band(fb.evidence,15)[1]}">${fb.evidence}/15 - ${band(fb.evidence,15)[0]}</span></div></div>
+  `;
+  document.getElementById("scoreBands").innerHTML = bandsHTML;
+  document.getElementById("writingFeedback").innerHTML = `
+    <div><strong>Strengths:</strong><ul>${fb.strengths.map(s=>`<li>${s}</li>`).join("")}</ul></div>
+    <div><strong>Opportunities to grow:</strong><ul>${fb.grows.map(s=>`<li>${s}</li>`).join("")}</ul></div>
+  `;
+
+  const teacher = document.getElementById("teacherView");
+  teacher.innerHTML = "";
+  cards.forEach(card=>{
+    const r = state.responses[card.id];
+    const row = document.createElement("div");
+    row.className = "teacher-table teacher-row";
+    row.innerHTML = `<div><strong>${card.id}</strong></div><div>${prettyDirection(r.direction)}</div><div>${r.importance}/5</div><div>${r.reason}</div>`;
+    teacher.appendChild(row);
+  });
+}
+</script>
+</body>
+</html>
